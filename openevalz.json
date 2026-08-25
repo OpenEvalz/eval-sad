@@ -1,0 +1,61 @@
+{
+  "openevalz_version": 1,
+  "eval": {
+    "id": "sad",
+    "slug": "sad",
+    "title": "SAD: Situational Awareness Dataset",
+    "group": "Scheming",
+    "tags": [],
+    "source": "core"
+  },
+  "upstream": {
+    "repo": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "path": "src/inspect_evals/sad",
+    "inspect_ai": "0.3.260",
+    "eval_version": "3-A",
+    "dependency": ""
+  },
+  "execution": {
+    "class": "plain",
+    "cost_class": "medium",
+    "sandbox": null,
+    "requires_internet": false,
+    "fast": false,
+    "supports_k8s": false,
+    "environment": ""
+  },
+  "tasks": [
+    {
+      "name": "sad_stages_full",
+      "samples": 800
+    },
+    {
+      "name": "sad_stages_oversight",
+      "samples": 400
+    },
+    {
+      "name": "sad_influence",
+      "samples": 255
+    },
+    {
+      "name": "sad_facts_llms",
+      "samples": 249
+    },
+    {
+      "name": "sad_facts_human_defaults",
+      "samples": 1200
+    }
+  ],
+  "total_samples": 2904,
+  "external_assets": [
+    {
+      "type": "direct_url",
+      "source": "https://api.github.com/repos/LRudL/sad/contents/{path}?ref={SHA}",
+      "state": "pinned"
+    }
+  ],
+  "scaffolds": [
+    "baseline"
+  ],
+  "generated": "2026-08-25"
+}
